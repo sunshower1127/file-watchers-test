@@ -1,0 +1,16 @@
+{
+  "name": "parcel-watcher",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@parcel/watcher": "^2.5.6"
+  }
+}
